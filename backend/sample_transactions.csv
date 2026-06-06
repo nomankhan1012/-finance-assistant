@@ -1,0 +1,20 @@
+date,merchant,category,amount,description
+2026-05-01,TechNova Inc,salary,5200.00,Monthly Salary
+2026-05-02,Fresh Foods Market,groceries,-145.20,Weekly groceries
+2026-05-03,Metro Transit,transportation,-45.00,Monthly pass
+2026-05-05,City Power & Light,utilities,-95.40,Electricity bill
+2026-05-08,Netflix,entertainment,-15.99,Monthly subscription
+2026-05-10,Amazon,shopping,-89.99,Home goods
+2026-05-12,Fresh Foods Market,groceries,-112.50,Weekly groceries
+2026-05-15,Spotify,entertainment,-10.99,Monthly subscription
+2026-05-18,Uber Eats,dining,-35.50,Dinner delivery
+2026-05-20,Gympass,health,-45.00,Monthly gym membership
+2026-05-22,Fresh Foods Market,groceries,-130.25,Weekly groceries
+2026-05-25,Corner Coffee,dining,-4.50,Morning coffee
+2026-05-26,Corner Coffee,dining,-4.50,Morning coffee
+2026-05-28,Corner Coffee,dining,-4.50,Morning coffee
+2026-06-01,TechNova Inc,salary,5200.00,Monthly Salary
+2026-06-02,Water Utility,utilities,-40.00,Water bill
+2026-06-03,Fresh Foods Market,groceries,-150.00,Weekly groceries
+2026-06-04,Uber,transportation,-18.50,Ride to work
+2026-06-05,Apple,shopping,-1200.00,New laptop
